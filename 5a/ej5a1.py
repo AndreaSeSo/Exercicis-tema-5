@@ -67,7 +67,7 @@ class Student:
         return f"Name: {self.name}, Age: {self.age}, Average: {self.average}"
 
     def grade(self, new_grade):
-        self.average = new_grade
+        self.average = (self.average + new_grade) / 2
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
